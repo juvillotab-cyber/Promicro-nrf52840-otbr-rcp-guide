@@ -1,0 +1,31 @@
+# Build artifacts
+build/
+*.o
+*.d
+*.elf
+*.bin
+*.map
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# OTBR data
+/var/lib/otbr/
+
+# Environment overrides
+otbr-env.list
+.env
